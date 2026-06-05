@@ -29,17 +29,6 @@ NeuroScape is a web-based application designed for interactive visualization of 
 | 3D Utilities | @react-three/drei | 10.7.7 |
 | Post-Processing Effects | @react-three/postprocessing | 3.0.4 |
 | Animation | Framer Motion | 12.38.0 |
-| Animation Engine | GSAP | 3.15.0 |
-| Data Visualization | D3.js | 7.9.0 |
-| Text Editor | @tiptap/react | 3.23.4 |
-| Audio Synthesis | Tone.js | 15.1.22 |
-| Smooth Scrolling | @studio-freight/lenis | 1.0.42 |
-| State Management | Zustand | 5.0.13 |
-| Routing | React Router DOM | 7.15.1 |
-| Styling | Tailwind CSS | 4.3.0 |
-| Icons | Lucide React | 1.16.0 |
-| Command Palette | cmdk | 1.1.1 |
-| Code Quality | ESLint | 10.3.0 |
 
 ---
 
