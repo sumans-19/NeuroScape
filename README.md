@@ -118,41 +118,6 @@ npm run dev
 
 The application will launch at `http://localhost:5173` with automatic reload on code changes.
 
-### Production Build
-
-Create an optimized production build:
-
-```bash
-npm run build
-```
-
-This command:
-- Compiles TypeScript to JavaScript
-- Bundles and minifies code
-- Optimizes assets for deployment
-- Outputs to `dist/` directory
-
-### Preview Production Build
-
-Test the production build locally:
-
-```bash
-npm run preview
-```
-
-Serves the production build from `dist/` directory for local verification before deployment.
-
-### Code Quality Check
-
-Run ESLint to check code quality:
-
-```bash
-npm run lint
-```
-
-Identifies code quality issues, style violations, and potential bugs.
-
----
 
 ## Performance Metrics
 
@@ -170,26 +135,6 @@ JavaScript:      591 bytes (0.40%)
 - **Production Build Size**: Optimized with gzip compression
 - **3D Rendering**: 60 FPS on modern hardware
 
-### Bundle Analysis
-- **Main Bundle**: Optimized via Vite
-- **Code Splitting**: Enabled with React Router
-- **Tree Shaking**: Enabled for unused code removal
-
-### Browser Support
-- Chrome/Chromium (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-**Requirements**: WebGL 2.0 support necessary for 3D rendering
-
-### Resource Optimization
-- Lazy loading of components with React Router
-- Efficient WebGL resource management
-- Post-processing effects optimization
-- Audio synthesis buffer management
-
----
 
 ## Project Structure
 
@@ -215,64 +160,6 @@ NeuroScape/
 
 ---
 
-## Development Workflow
-
-### Hot Module Replacement
-
-During development, code changes automatically reflect without full page reload:
-
-```bash
-npm run dev
-```
-
-### Type Checking
-
-Verify TypeScript types:
-
-```bash
-tsc --noEmit
-```
-
-### Update Dependencies
-
-Check for and install updates:
-
-```bash
-npm update
-```
-
-### Security Audit
-
-Scan for vulnerabilities:
-
-```bash
-npm audit
-```
-
----
-
-## Deployment
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-### Deploy Static Files
-
-The `dist/` directory contains production-ready files deployable to:
-- Vercel
-- Netlify
-- GitHub Pages
-- AWS S3
-- Any static hosting service
-
-### Environment Variables
-
-Create `.env.production` for production configuration and `.env.development` for development settings.
-
----
 
 ## Repository Details
 
@@ -283,6 +170,4 @@ Create `.env.production` for production configuration and `.env.development` for
 - **Status**: Active Development
 - **Created**: May 2026
 
----
 
-**Last Updated**: June 2026
